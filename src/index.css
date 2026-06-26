@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-primary: "Outfit", sans-serif;
+  --font-secondary: "Space Grotesk", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-primary);
+  background-color: #050816;
+  color: #f0f0f0;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0f1e;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #a855f7, #ec4899);
+  border-radius: 4px;
+}
+
+/* Gradient text utility */
+.gradient-text {
+  background: linear-gradient(135deg, #a855f7 0%, #ec4899 50%, #f97316 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Hash link offset for sticky nav */
+section {
+  scroll-margin-top: 80px;
+}
+
+/* Canvas loader */
+.canvas-loader {
+  font-size: 10px;
+  margin: 0 auto;
+  text-indent: -9999em;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(to right, #a855f7 10%, rgba(168,85,247,0) 42%);
+  position: relative;
+  animation: load3 1.4s infinite linear;
+  transform: translateZ(0);
+}
+.canvas-loader::before {
+  width: 50%;
+  height: 50%;
+  background: #a855f7;
+  border-radius: 100% 0 0 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  content: "";
+}
+.canvas-loader::after {
+  background: #050816;
+  width: 75%;
+  height: 75%;
+  border-radius: 50%;
+  content: "";
+  margin: auto;
+  position: absolute;
+  top: 0; left: 0; bottom: 0; right: 0;
+}
+@keyframes load3 {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Glassmorphism */
+.glass-card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Timeline */
+.vertical-timeline::before {
+  background: linear-gradient(180deg, #a855f7, #ec4899, #f97316) !important;
+}
+.vertical-timeline-element-content {
+  background: rgba(255,255,255,0.03) !important;
+  border: 1px solid rgba(168,85,247,0.2) !important;
+  box-shadow: 0 4px 30px rgba(168,85,247,0.1) !important;
+}
+.vertical-timeline-element-content-arrow {
+  border-right-color: rgba(168,85,247,0.2) !important;
+}
+
+/* Scanning line animation (About section camera HUD) */
+@keyframes scan {
+  0%   { transform: translateY(0%); opacity: 0; }
+  10%  { opacity: 1; }
+  90%  { opacity: 1; }
+  100% { transform: translateY(500%); opacity: 0; }
+}
+
+/* Project section glow card hover */
+.project-glow:hover {
+  box-shadow: 0 0 40px rgba(168, 85, 247, 0.08), 0 8px 32px rgba(0,0,0,0.4);
+}
+
+/* Faint bg alpha for specialties chips */
+.bg-white\/3 { background: rgba(255,255,255,0.03); }
+.border-white\/6 { border-color: rgba(255,255,255,0.06); }
+.border-white\/8 { border-color: rgba(255,255,255,0.08); }
