@@ -463,25 +463,25 @@ const WRITING_SAMPLES = [
   {
     id: 1,
     title: "Writing Sample 1",
-    description: "Long-form brand storytelling — crafted to inform, engage, and convert.",
+    
     icon: "📝",
-    tag: "Brand Copy",
+    tag: "Brand Copy 1",
     src: "https://drive.google.com/file/d/1sFwU3SWxPMJEXyj-jdogPfGO4Gj4KdgB/preview",
   },
   {
     id: 2,
     title: "Writing Sample 2",
-    description: "SEO-optimised article structure with research-backed insights and narrative flow.",
-    icon: "🔍",
-    tag: "SEO Article",
+    
+    icon: "📝",
+    tag: "Brand Copy 2",
     src: "https://drive.google.com/file/d/1mqYi5CCzWKA36b5UDSJQCl-CIqHSDHGp/preview",
   },
   {
     id: 3,
     title: "Writing Sample 3",
-    description: "Script-driven content built for video essays and social-first storytelling.",
-    icon: "🎙️",
-    tag: "Script / Essay",
+    
+    icon: "📝",
+    tag: "Brand Copy 3",
     src: "https://drive.google.com/file/d/1doENuWd0fgCCFmJg_bGiSYwzxG_v_r6Y/preview",
   },
 ];

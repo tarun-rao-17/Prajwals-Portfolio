@@ -16,7 +16,9 @@ const Navbar = () => {
   const handleNav = (id) => {
     setActive(id);
     setMenuOpen(false);
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+    setTimeout(() => {
+      document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+    }, 300);
   };
 
   return (

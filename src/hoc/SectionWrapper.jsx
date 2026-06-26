@@ -11,7 +11,7 @@ const SectionWrapper = (Component, idName) =>
         className="relative z-0 mx-auto max-w-7xl px-6 sm:px-16 py-10"
         id={idName}
       >
-        <span className="hash-span" id={idName}>&nbsp;</span>
+        <span className="hash-span">&nbsp;</span>
         <Component />
       </motion.section>
     );
