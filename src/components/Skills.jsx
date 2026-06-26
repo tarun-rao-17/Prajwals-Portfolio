@@ -102,7 +102,7 @@ const Skills = () => (
       variants={fadeIn("up", "tween", 0.6, 0.8)}
       className="mt-12 flex flex-wrap gap-3 justify-center"
     >
-      {["Premiere Pro","After Effects","DaVinci Resolve","Final Cut","CapCut","Canva","Audition","Photoshop","WordPress","Notion","Trello"].map((tool) => (
+      {["Premiere Pro","After Effects","CapCut","Canva","Photoshop","Notion"].map((tool) => (
         <span
           key={tool}
           className="px-4 py-2 rounded-full text-xs font-semibold text-gray-300 glass-card border border-white/10 hover:border-purple-500/40 hover:text-purple-300 transition-all duration-200 cursor-default"
