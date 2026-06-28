@@ -268,21 +268,38 @@ const DirectionSection = () => (
               Directed a brand ad for <span className="text-amber-300 font-semibold">Nudge</span> — a focus &amp; behaviour app built to help people build better habits and stay intentional. The reel captures the tension between distraction and deep work, using visual metaphors and tight pacing to communicate the app&apos;s core promise: <span className="text-amber-300 font-semibold">reclaim your attention</span>.
             </p>
           </div>
-          <motion.a
-            href="https://www.instagram.com/reel/DZFvTcouaH4/?igsh=cGlxM2I2MDN6dWhx"
-            target="_blank"
-            rel="noopener noreferrer"
-            whileHover={{ scale: 1.06, boxShadow: "0 0 20px rgba(245,158,11,0.25)" }}
-            whileTap={{ scale: 0.95 }}
-            className="flex items-center gap-2 px-4 py-2.5 rounded-full font-semibold text-xs text-amber-300 whitespace-nowrap border border-amber-500/30 hover:border-amber-400/50 hover:text-amber-200 transition-colors duration-300 self-start sm:self-center shrink-0"
-            style={{ background: "linear-gradient(135deg, rgba(245,158,11,0.12), rgba(249,115,22,0.08))", backdropFilter: "blur(8px)" }}
-          >
-            <svg className="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24">
-              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
-            </svg>
-            View Ads on Instagram
-            <motion.span animate={{ x: [0, 4, 0] }} transition={{ duration: 1.5, repeat: Infinity }}>→</motion.span>
-          </motion.a>
+          <div className="flex flex-row sm:flex-col gap-3 self-start sm:self-center flex-wrap">
+            <motion.a
+              href="https://www.instagram.com/reel/DZFvTcouaH4/?igsh=cGlxM2I2MDN6dWhx"
+              target="_blank"
+              rel="noopener noreferrer"
+              whileHover={{ scale: 1.06, boxShadow: "0 0 20px rgba(245,158,11,0.25)" }}
+              whileTap={{ scale: 0.95 }}
+              className="flex items-center gap-2 px-4 py-2.5 rounded-full font-semibold text-xs text-amber-300 whitespace-nowrap border border-amber-500/30 hover:border-amber-400/50 hover:text-amber-200 transition-colors duration-300 shrink-0"
+              style={{ background: "linear-gradient(135deg, rgba(245,158,11,0.12), rgba(249,115,22,0.08))", backdropFilter: "blur(8px)" }}
+            >
+              <svg className="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+              </svg>
+              View Ad 1
+              <motion.span animate={{ x: [0, 4, 0] }} transition={{ duration: 1.5, repeat: Infinity }}>→</motion.span>
+            </motion.a>
+            <motion.a
+              href="https://www.instagram.com/reel/DaHo9v_uxJk/?igsh=am1iYml6ZHNsNjVw"
+              target="_blank"
+              rel="noopener noreferrer"
+              whileHover={{ scale: 1.06, boxShadow: "0 0 20px rgba(245,158,11,0.25)" }}
+              whileTap={{ scale: 0.95 }}
+              className="flex items-center gap-2 px-4 py-2.5 rounded-full font-semibold text-xs text-amber-300 whitespace-nowrap border border-amber-500/30 hover:border-amber-400/50 hover:text-amber-200 transition-colors duration-300 shrink-0"
+              style={{ background: "linear-gradient(135deg, rgba(245,158,11,0.12), rgba(249,115,22,0.08))", backdropFilter: "blur(8px)" }}
+            >
+              <svg className="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+              </svg>
+              View Ad 2
+              <motion.span animate={{ x: [0, 4, 0] }} transition={{ duration: 1.5, repeat: Infinity }}>→</motion.span>
+            </motion.a>
+          </div>
         </div>
       </motion.div>
     </div>
